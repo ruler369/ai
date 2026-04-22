@@ -1,0 +1,40 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: research-assistant
+  datasource:
+    url: ${APP_DB_URL:jdbc:mysql://localhost:3306/ai_research?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true}
+    username: ${APP_DB_USERNAME:root}
+    password: ${APP_DB_PASSWORD:1234}
+    driver-class-name: ${APP_DB_DRIVER:com.mysql.cj.jdbc.Driver}
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 20MB
+  sql:
+    init:
+      mode: always
+  h2:
+    console:
+      enabled: true
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+
+app:
+  ai:
+    api-key: ${APP_AI_API_KEY:sk-183ff34a26ab499dad5e426794cdd75f}
+    base-url: ${APP_AI_BASE_URL:https://dashscope.aliyuncs.com/compatible-mode/v1}
+    model-name: ${APP_AI_MODEL_NAME:qwen-vl-plus}
+    request-timeout-seconds: ${APP_AI_REQUEST_TIMEOUT_SECONDS:30}
+    use-system-proxy: ${APP_AI_USE_SYSTEM_PROXY:false}
+    proxy-host: ${APP_AI_PROXY_HOST:}
+    proxy-port: ${APP_AI_PROXY_PORT:}
+  jwt:
+    secret: ${APP_JWT_SECRET:research-platform-secret-key-change-me-1234567890}
+    expiration-hours: ${APP_JWT_EXPIRATION_HOURS:24}
+  storage:
+    root: ${APP_STORAGE_ROOT:./storage}

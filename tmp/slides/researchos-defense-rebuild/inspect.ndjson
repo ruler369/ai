@@ -1,0 +1,533 @@
+{"kind":"deck","id":"researchos-defense-rebuild","slideCount":10,"slideSize":{"width":1280,"height":720}}
+{"kind":"slide","slide":1,"id":"kainpg"}
+{"kind":"slide","slide":2,"id":"fpgrfs"}
+{"kind":"slide","slide":3,"id":"8w44ru"}
+{"kind":"slide","slide":4,"id":"yuhbo6"}
+{"kind":"slide","slide":5,"id":"cqf0kx"}
+{"kind":"slide","slide":6,"id":"v6idim"}
+{"kind":"slide","slide":7,"id":"v6ncsy"}
+{"kind":"slide","slide":8,"id":"cl348i"}
+{"kind":"slide","slide":9,"id":"ak6yiw"}
+{"kind":"slide","slide":10,"id":"jz2wiw"}
+{"kind":"shape","slide":1,"id":"2","role":"cover decor","shapeType":"ellipse","bbox":[-100,500,420,360]}
+{"kind":"shape","slide":1,"id":"3","role":"cover decor","shapeType":"ellipse","bbox":[920,-120,420,420]}
+{"kind":"shape","slide":1,"id":"4","role":"cover logo","shapeType":"roundRect","bbox":[64,86,116,116]}
+{"kind":"textbox","slide":1,"id":"5","role":"cover logo letter","text":"R","textPreview":"R","textChars":1,"textLines":1,"bbox":[64,96,116,96]}
+{"kind":"textbox","slide":1,"id":"6","role":"cover kicker","text":"中国大学生计算机设计大赛答辩","textPreview":"中国大学生计算机设计大赛答辩","textChars":14,"textLines":1,"bbox":[218,98,470,26]}
+{"kind":"textbox","slide":1,"id":"7","role":"cover title","text":"ResearchOS 智能科研协作平台","textPreview":"ResearchOS 智能科研协作平台","textChars":19,"textLines":1,"bbox":[216,138,760,150]}
+{"kind":"textbox","slide":1,"id":"8","role":"cover subtitle","text":"面向科研协作场景的 AI 工作台","textPreview":"面向科研协作场景的 AI 工作台","textChars":16,"textLines":1,"bbox":[218,292,720,42]}
+{"kind":"shape","slide":1,"id":"9","role":"cover moment","shapeType":"roundRect","bbox":[218,352,520,70]}
+{"kind":"textbox","slide":1,"id":"10","role":"cover highlight","text":"文献管理 · 项目协作 · 流式对话 · 论文智能辅助","textPreview":"文献管理 · 项目协作 · 流式对话 · 论文智能辅助","textChars":27,"textLines":1,"bbox":[242,372,470,26]}
+{"kind":"shape","slide":1,"id":"11","role":"tag 1","shapeType":"roundRect","bbox":[218,452,85,28]}
+{"kind":"textbox","slide":1,"id":"12","role":"tag text 1","text":"统一工作台","textPreview":"统一工作台","textChars":5,"textLines":1,"bbox":[230,458,61,16]}
+{"kind":"shape","slide":1,"id":"13","role":"tag 2","shapeType":"roundRect","bbox":[315,452,85,28]}
+{"kind":"textbox","slide":1,"id":"14","role":"tag text 2","text":"上下文可控","textPreview":"上下文可控","textChars":5,"textLines":1,"bbox":[327,458,61,16]}
+{"kind":"shape","slide":1,"id":"15","role":"tag 3","shapeType":"roundRect","bbox":[412,452,85,28]}
+{"kind":"textbox","slide":1,"id":"16","role":"tag text 3","text":"结果可验证","textPreview":"结果可验证","textChars":5,"textLines":1,"bbox":[424,458,61,16]}
+{"kind":"shape","slide":1,"id":"17","role":"cover callout 1 panel","shapeType":"roundRect","bbox":[848,116,308,126]}
+{"kind":"shape","slide":1,"id":"18","role":"cover callout 1 accent","shapeType":"rect","bbox":[848,116,308,7]}
+{"kind":"textbox","slide":1,"id":"19","role":"cover callout 1 title","text":"答辩主线","textPreview":"答辩主线","textChars":4,"textLines":1,"bbox":[866,134,272,28]}
+{"kind":"textbox","slide":1,"id":"20","role":"cover callout 1 body","text":"先讲痛点与定位\n随后讲架构与 AI\n最后用测试和界面收口","textPreview":"先讲痛点与定位 | 随后讲架构与 AI | 最后用测试和界面收口","textChars":28,"textLines":3,"bbox":[866,172,272,54]}
+{"kind":"shape","slide":1,"id":"21","role":"cover callout 2 panel","shapeType":"roundRect","bbox":[848,262,308,126]}
+{"kind":"shape","slide":1,"id":"22","role":"cover callout 2 accent","shapeType":"rect","bbox":[848,262,308,7]}
+{"kind":"textbox","slide":1,"id":"23","role":"cover callout 2 title","text":"项目价值","textPreview":"项目价值","textChars":4,"textLines":1,"bbox":[866,280,272,28]}
+{"kind":"textbox","slide":1,"id":"24","role":"cover callout 2 body","text":"把 AI 从单点聊天能力\n变成科研流程中的可验证助手","textPreview":"把 AI 从单点聊天能力 | 变成科研流程中的可验证助手","textChars":26,"textLines":2,"bbox":[866,318,272,54]}
+{"kind":"shape","slide":1,"id":"25","role":"cover callout 3 panel","shapeType":"roundRect","bbox":[848,408,308,126]}
+{"kind":"shape","slide":1,"id":"26","role":"cover callout 3 accent","shapeType":"rect","bbox":[848,408,308,7]}
+{"kind":"textbox","slide":1,"id":"27","role":"cover callout 3 title","text":"展示重点","textPreview":"展示重点","textChars":4,"textLines":1,"bbox":[866,426,272,28]}
+{"kind":"textbox","slide":1,"id":"28","role":"cover callout 3 body","text":"文献管理、评论协作、\nSSE 流式对话与 LaTeX 辅助","textPreview":"文献管理、评论协作、 | SSE 流式对话与 LaTeX 辅助","textChars":29,"textLines":2,"bbox":[866,464,272,54]}
+{"kind":"shape","slide":1,"id":"29","role":"bottom claim panel","shapeType":"roundRect","bbox":[64,654,1152,42]}
+{"kind":"textbox","slide":1,"id":"30","role":"bottom claim","text":"ResearchOS 的核心价值，是把 AI 从单点能力变成科研流程中的可验证助手。","textPreview":"ResearchOS 的核心价值，是把 AI 从单点能力变成科研流程中的可验证助手。","textChars":42,"textLines":1,"bbox":[84,664,1112,20]}
+{"kind":"shape","slide":2,"id":"2","role":"top stripe","shapeType":"rect","bbox":[0,0,1280,12]}
+{"kind":"shape","slide":2,"id":"3","role":"decor blob","shapeType":"ellipse","bbox":[-110,-60,280,280]}
+{"kind":"shape","slide":2,"id":"4","role":"decor blob","shapeType":"ellipse","bbox":[1040,-120,340,340]}
+{"kind":"shape","slide":2,"id":"5","role":"decor blob","shapeType":"ellipse","bbox":[1020,530,320,320]}
+{"kind":"shape","slide":2,"id":"6","role":"section pill","shapeType":"roundRect","bbox":[64,30,128,34]}
+{"kind":"textbox","slide":2,"id":"7","role":"section label","text":"痛点","textPreview":"痛点","textChars":2,"textLines":1,"bbox":[78,35,100,22]}
+{"kind":"textbox","slide":2,"id":"8","role":"slide number","text":"02 / 10","textPreview":"02 / 10","textChars":7,"textLines":1,"bbox":[1120,34,96,24]}
+{"kind":"textbox","slide":2,"id":"9","role":"title","text":"科研协作的真实痛点","textPreview":"科研协作的真实痛点","textChars":9,"textLines":1,"bbox":[64,78,760,64]}
+{"kind":"textbox","slide":2,"id":"10","role":"subtitle","text":"ResearchOS 解决的不是单一功能，而是完整工作流的断裂。","textPreview":"ResearchOS 解决的不是单一功能，而是完整工作流的断裂。","textChars":32,"textLines":1,"bbox":[66,136,860,46]}
+{"kind":"shape","slide":2,"id":"11","role":"header rule","shapeType":"rect","bbox":[64,190,1152,1]}
+{"kind":"shape","slide":2,"id":"12","role":"pain 1 panel","shapeType":"roundRect","bbox":[64,226,254,126]}
+{"kind":"shape","slide":2,"id":"13","role":"pain 1 accent","shapeType":"rect","bbox":[64,226,254,7]}
+{"kind":"shape","slide":2,"id":"14","role":"pain 1 badge","shapeType":"ellipse","bbox":[82,242,30,30]}
+{"kind":"textbox","slide":2,"id":"15","role":"pain 1 badge text","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[82,243,30,28]}
+{"kind":"textbox","slide":2,"id":"16","role":"pain 1 title","text":"文献分散","textPreview":"文献分散","textChars":4,"textLines":1,"bbox":[124,244,176,28]}
+{"kind":"textbox","slide":2,"id":"17","role":"pain 1 body","text":"检索、下载、整理分散在多个平台\n资料沉淀成本高，重复劳动多。","textPreview":"检索、下载、整理分散在多个平台 | 资料沉淀成本高，重复劳动多。","textChars":30,"textLines":2,"bbox":[82,282,218,54]}
+{"kind":"shape","slide":2,"id":"18","role":"pain 2 panel","shapeType":"roundRect","bbox":[336,226,254,126]}
+{"kind":"shape","slide":2,"id":"19","role":"pain 2 accent","shapeType":"rect","bbox":[336,226,254,7]}
+{"kind":"shape","slide":2,"id":"20","role":"pain 2 badge","shapeType":"ellipse","bbox":[354,242,30,30]}
+{"kind":"textbox","slide":2,"id":"21","role":"pain 2 badge text","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[354,243,30,28]}
+{"kind":"textbox","slide":2,"id":"22","role":"pain 2 title","text":"上下文断裂","textPreview":"上下文断裂","textChars":5,"textLines":1,"bbox":[396,244,176,28]}
+{"kind":"textbox","slide":2,"id":"23","role":"pain 2 body","text":"讨论脱离原文，结论难追踪\n批注、问答、摘要很难统一承载。","textPreview":"讨论脱离原文，结论难追踪 | 批注、问答、摘要很难统一承载。","textChars":28,"textLines":2,"bbox":[354,282,218,54]}
+{"kind":"shape","slide":2,"id":"24","role":"pain 3 panel","shapeType":"roundRect","bbox":[64,370,254,126]}
+{"kind":"shape","slide":2,"id":"25","role":"pain 3 accent","shapeType":"rect","bbox":[64,370,254,7]}
+{"kind":"shape","slide":2,"id":"26","role":"pain 3 badge","shapeType":"ellipse","bbox":[82,386,30,30]}
+{"kind":"textbox","slide":2,"id":"27","role":"pain 3 badge text","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[82,387,30,28]}
+{"kind":"textbox","slide":2,"id":"28","role":"pain 3 title","text":"重复操作","textPreview":"重复操作","textChars":4,"textLines":1,"bbox":[124,388,176,28]}
+{"kind":"textbox","slide":2,"id":"29","role":"pain 3 body","text":"摘要、翻译、问答、公式转写\n每次都要重新整理同一份内容。","textPreview":"摘要、翻译、问答、公式转写 | 每次都要重新整理同一份内容。","textChars":28,"textLines":2,"bbox":[82,426,218,54]}
+{"kind":"shape","slide":2,"id":"30","role":"pain 4 panel","shapeType":"roundRect","bbox":[336,370,254,126]}
+{"kind":"shape","slide":2,"id":"31","role":"pain 4 accent","shapeType":"rect","bbox":[336,370,254,7]}
+{"kind":"shape","slide":2,"id":"32","role":"pain 4 badge","shapeType":"ellipse","bbox":[354,386,30,30]}
+{"kind":"textbox","slide":2,"id":"33","role":"pain 4 badge text","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[354,387,30,28]}
+{"kind":"textbox","slide":2,"id":"34","role":"pain 4 title","text":"留痕困难","textPreview":"留痕困难","textChars":4,"textLines":1,"bbox":[396,388,176,28]}
+{"kind":"textbox","slide":2,"id":"35","role":"pain 4 body","text":"研究过程容易散落在聊天记录里\n后续复盘和协作接手都不方便。","textPreview":"研究过程容易散落在聊天记录里 | 后续复盘和协作接手都不方便。","textChars":29,"textLines":2,"bbox":[354,426,218,54]}
+{"kind":"shape","slide":2,"id":"36","role":"workflow panel","shapeType":"roundRect","bbox":[604,226,612,338]}
+{"kind":"shape","slide":2,"id":"37","role":"workflow panel accent","shapeType":"rect","bbox":[604,226,612,7]}
+{"kind":"textbox","slide":2,"id":"38","role":"workflow heading","text":"传统科研流程中的断点","textPreview":"传统科研流程中的断点","textChars":10,"textLines":1,"bbox":[626,244,220,24]}
+{"kind":"textbox","slide":2,"id":"39","role":"workflow subtitle","text":"同一条链路中的不同动作，往往被拆散到多个工具里。","textPreview":"同一条链路中的不同动作，往往被拆散到多个工具里。","textChars":24,"textLines":1,"bbox":[626,274,500,22]}
+{"kind":"shape","slide":2,"id":"40","role":"workflow row 1","shapeType":"roundRect","bbox":[626,310,560,40]}
+{"kind":"shape","slide":2,"id":"41","role":"workflow row accent 1","shapeType":"rect","bbox":[626,310,7,40]}
+{"kind":"shape","slide":2,"id":"42","role":"workflow badge 1","shapeType":"ellipse","bbox":[642,317,26,26]}
+{"kind":"textbox","slide":2,"id":"43","role":"workflow badge 1 text","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[642,318,26,24]}
+{"kind":"textbox","slide":2,"id":"44","role":"workflow row title 1","text":"检索","textPreview":"检索","textChars":2,"textLines":1,"bbox":[676,320,84,18]}
+{"kind":"textbox","slide":2,"id":"45","role":"workflow row body 1","text":"多个平台切换，找资料成本高","textPreview":"多个平台切换，找资料成本高","textChars":13,"textLines":1,"bbox":[768,320,392,18]}
+{"kind":"shape","slide":2,"id":"46","role":"workflow row 2","shapeType":"roundRect","bbox":[626,358,560,40]}
+{"kind":"shape","slide":2,"id":"47","role":"workflow row accent 2","shapeType":"rect","bbox":[626,358,7,40]}
+{"kind":"shape","slide":2,"id":"48","role":"workflow badge 2","shapeType":"ellipse","bbox":[642,365,26,26]}
+{"kind":"textbox","slide":2,"id":"49","role":"workflow badge 2 text","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[642,366,26,24]}
+{"kind":"textbox","slide":2,"id":"50","role":"workflow row title 2","text":"阅读","textPreview":"阅读","textChars":2,"textLines":1,"bbox":[676,368,84,18]}
+{"kind":"textbox","slide":2,"id":"51","role":"workflow row body 2","text":"上下文不连续，标注难追踪","textPreview":"上下文不连续，标注难追踪","textChars":12,"textLines":1,"bbox":[768,368,392,18]}
+{"kind":"shape","slide":2,"id":"52","role":"workflow row 3","shapeType":"roundRect","bbox":[626,406,560,40]}
+{"kind":"shape","slide":2,"id":"53","role":"workflow row accent 3","shapeType":"rect","bbox":[626,406,7,40]}
+{"kind":"shape","slide":2,"id":"54","role":"workflow badge 3","shapeType":"ellipse","bbox":[642,413,26,26]}
+{"kind":"textbox","slide":2,"id":"55","role":"workflow badge 3 text","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[642,414,26,24]}
+{"kind":"textbox","slide":2,"id":"56","role":"workflow row title 3","text":"讨论","textPreview":"讨论","textChars":2,"textLines":1,"bbox":[676,416,84,18]}
+{"kind":"textbox","slide":2,"id":"57","role":"workflow row body 3","text":"聊天记录分散，结论难沉淀","textPreview":"聊天记录分散，结论难沉淀","textChars":12,"textLines":1,"bbox":[768,416,392,18]}
+{"kind":"shape","slide":2,"id":"58","role":"workflow row 4","shapeType":"roundRect","bbox":[626,454,560,40]}
+{"kind":"shape","slide":2,"id":"59","role":"workflow row accent 4","shapeType":"rect","bbox":[626,454,7,40]}
+{"kind":"shape","slide":2,"id":"60","role":"workflow badge 4","shapeType":"ellipse","bbox":[642,461,26,26]}
+{"kind":"textbox","slide":2,"id":"61","role":"workflow badge 4 text","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[642,462,26,24]}
+{"kind":"textbox","slide":2,"id":"62","role":"workflow row title 4","text":"整理","textPreview":"整理","textChars":2,"textLines":1,"bbox":[676,464,84,18]}
+{"kind":"textbox","slide":2,"id":"63","role":"workflow row body 4","text":"摘要、翻译、问答重复劳动多","textPreview":"摘要、翻译、问答重复劳动多","textChars":13,"textLines":1,"bbox":[768,464,392,18]}
+{"kind":"shape","slide":2,"id":"64","role":"workflow row 5","shapeType":"roundRect","bbox":[626,502,560,40]}
+{"kind":"shape","slide":2,"id":"65","role":"workflow row accent 5","shapeType":"rect","bbox":[626,502,7,40]}
+{"kind":"shape","slide":2,"id":"66","role":"workflow badge 5","shapeType":"ellipse","bbox":[642,509,26,26]}
+{"kind":"textbox","slide":2,"id":"67","role":"workflow badge 5 text","text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[642,510,26,24]}
+{"kind":"textbox","slide":2,"id":"68","role":"workflow row title 5","text":"复盘","textPreview":"复盘","textChars":2,"textLines":1,"bbox":[676,512,84,18]}
+{"kind":"textbox","slide":2,"id":"69","role":"workflow row body 5","text":"难以回看，也难以复用","textPreview":"难以回看，也难以复用","textChars":10,"textLines":1,"bbox":[768,512,392,18]}
+{"kind":"shape","slide":2,"id":"70","role":"bottom claim panel","shapeType":"roundRect","bbox":[64,654,1152,42]}
+{"kind":"textbox","slide":2,"id":"71","role":"bottom claim","text":"现有工具多解决单点问题，ResearchOS 关注的是“找文献 - 读文献 - 讨论 - 留痕 - 回写”的完整闭环。","textPreview":"现有工具多解决单点问题，ResearchOS 关注的是“找文献 - 读文献 - 讨论 - 留痕 - 回写”的完整闭环。","textChars":59,"textLines":1,"bbox":[84,664,1112,20]}
+{"kind":"shape","slide":3,"id":"2","role":"top stripe","shapeType":"rect","bbox":[0,0,1280,12]}
+{"kind":"shape","slide":3,"id":"3","role":"decor blob","shapeType":"ellipse","bbox":[-110,-60,280,280]}
+{"kind":"shape","slide":3,"id":"4","role":"decor blob","shapeType":"ellipse","bbox":[1040,-120,340,340]}
+{"kind":"shape","slide":3,"id":"5","role":"decor blob","shapeType":"ellipse","bbox":[1020,530,320,320]}
+{"kind":"shape","slide":3,"id":"6","role":"section pill","shapeType":"roundRect","bbox":[64,30,128,34]}
+{"kind":"textbox","slide":3,"id":"7","role":"section label","text":"定位","textPreview":"定位","textChars":2,"textLines":1,"bbox":[78,35,100,22]}
+{"kind":"textbox","slide":3,"id":"8","role":"slide number","text":"03 / 10","textPreview":"03 / 10","textChars":7,"textLines":1,"bbox":[1120,34,96,24]}
+{"kind":"textbox","slide":3,"id":"9","role":"title","text":"项目定位与目标用户","textPreview":"项目定位与目标用户","textChars":9,"textLines":1,"bbox":[64,78,760,64]}
+{"kind":"textbox","slide":3,"id":"10","role":"subtitle","text":"不是通用聊天机器人，而是科研协作平台 + AI 助手。","textPreview":"不是通用聊天机器人，而是科研协作平台 + AI 助手。","textChars":27,"textLines":1,"bbox":[66,136,860,46]}
+{"kind":"shape","slide":3,"id":"11","role":"header rule","shapeType":"rect","bbox":[64,190,1152,1]}
+{"kind":"shape","slide":3,"id":"12","role":"position panel","shapeType":"roundRect","bbox":[64,226,366,350]}
+{"kind":"shape","slide":3,"id":"13","role":"position panel accent","shapeType":"rect","bbox":[64,226,366,7]}
+{"kind":"textbox","slide":3,"id":"14","role":"position heading","text":"一句话定位","textPreview":"一句话定位","textChars":5,"textLines":1,"bbox":[84,248,180,22]}
+{"kind":"textbox","slide":3,"id":"15","role":"position statement","text":"ResearchOS 不是通用聊天机器人，而是“科研协作平台 + AI 助手”。","textPreview":"ResearchOS 不是通用聊天机器人，而是“科研协作平台 + AI 助手”。","textChars":40,"textLines":1,"bbox":[84,282,322,70]}
+{"kind":"textbox","slide":3,"id":"16","role":"position description","text":"系统以项目为中心，以论文为对象，以 AI 为辅助能力，把阅读、讨论、提问、总结和留痕放进同一个工作台。","textPreview":"系统以项目为中心，以论文为对象，以 AI 为辅助能力，把阅读、讨论、提问、总结和留痕放进同一个工作台。","textChars":51,"textLines":1,"bbox":[84,374,316,122]}
+{"kind":"textbox","slide":3,"id":"17","role":"position users label","text":"目标用户","textPreview":"目标用户","textChars":4,"textLines":1,"bbox":[84,526,120,20]}
+{"kind":"shape","slide":3,"id":"18","role":"tag 1","shapeType":"roundRect","bbox":[84,552,82,28]}
+{"kind":"textbox","slide":3,"id":"19","role":"tag text 1","text":"高校学生","textPreview":"高校学生","textChars":4,"textLines":1,"bbox":[96,558,58,16]}
+{"kind":"shape","slide":3,"id":"20","role":"tag 2","shapeType":"roundRect","bbox":[178,552,85,28]}
+{"kind":"textbox","slide":3,"id":"21","role":"tag text 2","text":"课题组成员","textPreview":"课题组成员","textChars":5,"textLines":1,"bbox":[190,558,61,16]}
+{"kind":"shape","slide":3,"id":"22","role":"tag 3","shapeType":"roundRect","bbox":[275,552,82,28]}
+{"kind":"textbox","slide":3,"id":"23","role":"tag text 3","text":"科研助理","textPreview":"科研助理","textChars":4,"textLines":1,"bbox":[287,558,58,16]}
+{"kind":"shape","slide":3,"id":"24","role":"user 1 panel","shapeType":"roundRect","bbox":[456,226,224,132]}
+{"kind":"shape","slide":3,"id":"25","role":"user 1 accent","shapeType":"rect","bbox":[456,226,224,7]}
+{"kind":"shape","slide":3,"id":"26","role":"user 1 badge","shapeType":"ellipse","bbox":[474,242,30,30]}
+{"kind":"textbox","slide":3,"id":"27","role":"user 1 badge text","text":"U1","textPreview":"U1","textChars":2,"textLines":1,"bbox":[474,243,30,28]}
+{"kind":"textbox","slide":3,"id":"28","role":"user 1 title","text":"高校学生","textPreview":"高校学生","textChars":4,"textLines":1,"bbox":[516,244,146,28]}
+{"kind":"textbox","slide":3,"id":"29","role":"user 1 body","text":"用于课程论文、科研入门\n和文献阅读理解。","textPreview":"用于课程论文、科研入门 | 和文献阅读理解。","textChars":20,"textLines":2,"bbox":[474,282,188,60]}
+{"kind":"shape","slide":3,"id":"30","role":"user 2 panel","shapeType":"roundRect","bbox":[696,226,224,132]}
+{"kind":"shape","slide":3,"id":"31","role":"user 2 accent","shapeType":"rect","bbox":[696,226,224,7]}
+{"kind":"shape","slide":3,"id":"32","role":"user 2 badge","shapeType":"ellipse","bbox":[714,242,30,30]}
+{"kind":"textbox","slide":3,"id":"33","role":"user 2 badge text","text":"U2","textPreview":"U2","textChars":2,"textLines":1,"bbox":[714,243,30,28]}
+{"kind":"textbox","slide":3,"id":"34","role":"user 2 title","text":"课题组成员","textPreview":"课题组成员","textChars":5,"textLines":1,"bbox":[756,244,146,28]}
+{"kind":"textbox","slide":3,"id":"35","role":"user 2 body","text":"用于团队协作、文献共享\n讨论批注和研究记录。","textPreview":"用于团队协作、文献共享 | 讨论批注和研究记录。","textChars":22,"textLines":2,"bbox":[714,282,188,60]}
+{"kind":"shape","slide":3,"id":"36","role":"user 3 panel","shapeType":"roundRect","bbox":[936,226,280,132]}
+{"kind":"shape","slide":3,"id":"37","role":"user 3 accent","shapeType":"rect","bbox":[936,226,280,7]}
+{"kind":"shape","slide":3,"id":"38","role":"user 3 badge","shapeType":"ellipse","bbox":[954,242,30,30]}
+{"kind":"textbox","slide":3,"id":"39","role":"user 3 badge text","text":"U3","textPreview":"U3","textChars":2,"textLines":1,"bbox":[954,243,30,28]}
+{"kind":"textbox","slide":3,"id":"40","role":"user 3 title","text":"科研助理","textPreview":"科研助理","textChars":4,"textLines":1,"bbox":[996,244,202,28]}
+{"kind":"textbox","slide":3,"id":"41","role":"user 3 body","text":"用于资料归档、摘要生成\n以及问答辅助。","textPreview":"用于资料归档、摘要生成 | 以及问答辅助。","textChars":19,"textLines":2,"bbox":[954,282,244,60]}
+{"kind":"shape","slide":3,"id":"42","role":"comparison panel","shapeType":"roundRect","bbox":[456,388,760,188]}
+{"kind":"shape","slide":3,"id":"43","role":"comparison panel accent","shapeType":"rect","bbox":[456,388,760,7]}
+{"kind":"textbox","slide":3,"id":"44","role":"comparison heading","text":"ResearchOS 与通用聊天工具的差异","textPreview":"ResearchOS 与通用聊天工具的差异","textChars":21,"textLines":1,"bbox":[474,404,724,22]}
+{"kind":"shape","slide":3,"id":"45","role":"comparison label 输入","shapeType":"rect","bbox":[474,446,118,24]}
+{"kind":"shape","slide":3,"id":"46","role":"comparison left 输入","shapeType":"rect","bbox":[592,446,230,24]}
+{"kind":"shape","slide":3,"id":"47","role":"comparison right 输入","shapeType":"rect","bbox":[822,446,376,24]}
+{"kind":"textbox","slide":3,"id":"48","role":"comparison row label 输入","text":"输入","textPreview":"输入","textChars":2,"textLines":1,"bbox":[484,454,102,18]}
+{"kind":"textbox","slide":3,"id":"49","role":"comparison left value 输入","text":"泛化提问，常常没有上下文","textPreview":"泛化提问，常常没有上下文","textChars":12,"textLines":1,"bbox":[604,454,212,18]}
+{"kind":"textbox","slide":3,"id":"50","role":"comparison right value 输入","text":"项目 / 论文上下文 + 用户选中文本","textPreview":"项目 / 论文上下文 + 用户选中文本","textChars":19,"textLines":1,"bbox":[834,454,358,18]}
+{"kind":"shape","slide":3,"id":"51","role":"comparison label 输出","shapeType":"rect","bbox":[474,476,118,24]}
+{"kind":"shape","slide":3,"id":"52","role":"comparison left 输出","shapeType":"rect","bbox":[592,476,230,24]}
+{"kind":"shape","slide":3,"id":"53","role":"comparison right 输出","shapeType":"rect","bbox":[822,476,376,24]}
+{"kind":"textbox","slide":3,"id":"54","role":"comparison row label 输出","text":"输出","textPreview":"输出","textChars":2,"textLines":1,"bbox":[484,484,102,18]}
+{"kind":"textbox","slide":3,"id":"55","role":"comparison left value 输出","text":"即时回复为主","textPreview":"即时回复为主","textChars":6,"textLines":1,"bbox":[604,484,212,18]}
+{"kind":"textbox","slide":3,"id":"56","role":"comparison right value 输出","text":"摘要、问答、翻译、LaTeX、评论辅助","textPreview":"摘要、问答、翻译、LaTeX、评论辅助","textChars":19,"textLines":1,"bbox":[834,484,358,18]}
+{"kind":"shape","slide":3,"id":"57","role":"comparison label 验证","shapeType":"rect","bbox":[474,506,118,24]}
+{"kind":"shape","slide":3,"id":"58","role":"comparison left 验证","shapeType":"rect","bbox":[592,506,230,24]}
+{"kind":"shape","slide":3,"id":"59","role":"comparison right 验证","shapeType":"rect","bbox":[822,506,376,24]}
+{"kind":"textbox","slide":3,"id":"60","role":"comparison row label 验证","text":"验证","textPreview":"验证","textChars":2,"textLines":1,"bbox":[484,514,102,18]}
+{"kind":"textbox","slide":3,"id":"61","role":"comparison left value 验证","text":"依赖用户自行判断","textPreview":"依赖用户自行判断","textChars":8,"textLines":1,"bbox":[604,514,212,18]}
+{"kind":"textbox","slide":3,"id":"62","role":"comparison right value 验证","text":"可以回到原文、评论和测试中核验","textPreview":"可以回到原文、评论和测试中核验","textChars":15,"textLines":1,"bbox":[834,514,358,18]}
+{"kind":"shape","slide":3,"id":"63","role":"comparison label 组织方式","shapeType":"rect","bbox":[474,536,118,24]}
+{"kind":"shape","slide":3,"id":"64","role":"comparison left 组织方式","shapeType":"rect","bbox":[592,536,230,24]}
+{"kind":"shape","slide":3,"id":"65","role":"comparison right 组织方式","shapeType":"rect","bbox":[822,536,376,24]}
+{"kind":"textbox","slide":3,"id":"66","role":"comparison row label 组织方式","text":"组织方式","textPreview":"组织方式","textChars":4,"textLines":1,"bbox":[484,544,102,18]}
+{"kind":"textbox","slide":3,"id":"67","role":"comparison left value 组织方式","text":"以会话为中心","textPreview":"以会话为中心","textChars":6,"textLines":1,"bbox":[604,544,212,18]}
+{"kind":"textbox","slide":3,"id":"68","role":"comparison right value 组织方式","text":"以项目为中心，适合科研协作","textPreview":"以项目为中心，适合科研协作","textChars":13,"textLines":1,"bbox":[834,544,358,18]}
+{"kind":"shape","slide":3,"id":"69","role":"bottom claim panel","shapeType":"roundRect","bbox":[64,654,1152,42]}
+{"kind":"textbox","slide":3,"id":"70","role":"bottom claim","text":"统一承载文献、评论、AI 对话和统计看板，才能真正减少切换成本。","textPreview":"统一承载文献、评论、AI 对话和统计看板，才能真正减少切换成本。","textChars":32,"textLines":1,"bbox":[84,664,1112,20]}
+{"kind":"shape","slide":4,"id":"2","role":"top stripe","shapeType":"rect","bbox":[0,0,1280,12]}
+{"kind":"shape","slide":4,"id":"3","role":"decor blob","shapeType":"ellipse","bbox":[-110,-60,280,280]}
+{"kind":"shape","slide":4,"id":"4","role":"decor blob","shapeType":"ellipse","bbox":[1040,-120,340,340]}
+{"kind":"shape","slide":4,"id":"5","role":"decor blob","shapeType":"ellipse","bbox":[1020,530,320,320]}
+{"kind":"shape","slide":4,"id":"6","role":"section pill","shapeType":"roundRect","bbox":[64,30,128,34]}
+{"kind":"textbox","slide":4,"id":"7","role":"section label","text":"架构","textPreview":"架构","textChars":2,"textLines":1,"bbox":[78,35,100,22]}
+{"kind":"textbox","slide":4,"id":"8","role":"slide number","text":"04 / 10","textPreview":"04 / 10","textChars":7,"textLines":1,"bbox":[1120,34,96,24]}
+{"kind":"textbox","slide":4,"id":"9","role":"title","text":"系统总体架构","textPreview":"系统总体架构","textChars":6,"textLines":1,"bbox":[64,78,760,64]}
+{"kind":"textbox","slide":4,"id":"10","role":"subtitle","text":"前端、后端、AI、数据和文件存储共同支撑同一工作流。","textPreview":"前端、后端、AI、数据和文件存储共同支撑同一工作流。","textChars":26,"textLines":1,"bbox":[66,136,860,46]}
+{"kind":"shape","slide":4,"id":"11","role":"header rule","shapeType":"rect","bbox":[64,190,1152,1]}
+{"kind":"shape","slide":4,"id":"12","role":"flow step 1 panel","shapeType":"roundRect","bbox":[64,238,256,194]}
+{"kind":"shape","slide":4,"id":"13","role":"flow step 1 accent","shapeType":"rect","bbox":[64,238,256,7]}
+{"kind":"shape","slide":4,"id":"14","role":"flow step 1 badge","shapeType":"ellipse","bbox":[82,254,30,30]}
+{"kind":"textbox","slide":4,"id":"15","role":"flow step 1 badge text","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[82,255,30,28]}
+{"kind":"textbox","slide":4,"id":"16","role":"flow step 1 title","text":"前端层","textPreview":"前端层","textChars":3,"textLines":1,"bbox":[124,256,178,28]}
+{"kind":"textbox","slide":4,"id":"17","role":"flow step 1 body","text":"Vue 3 + Element Plus + ECharts\nMarkdown 渲染、PDF 预览、页面交互。","textPreview":"Vue 3 + Element Plus + ECharts | Markdown 渲染、PDF 预览、页面交互。","textChars":55,"textLines":2,"bbox":[82,294,220,122]}
+{"kind":"shape","slide":4,"id":"18","role":"flow arrow 1","shapeType":"rightArrow","bbox":[329,324,24,22]}
+{"kind":"shape","slide":4,"id":"19","role":"flow step 2 panel","shapeType":"roundRect","bbox":[362,238,256,194]}
+{"kind":"shape","slide":4,"id":"20","role":"flow step 2 accent","shapeType":"rect","bbox":[362,238,256,7]}
+{"kind":"shape","slide":4,"id":"21","role":"flow step 2 badge","shapeType":"ellipse","bbox":[380,254,30,30]}
+{"kind":"textbox","slide":4,"id":"22","role":"flow step 2 badge text","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[380,255,30,28]}
+{"kind":"textbox","slide":4,"id":"23","role":"flow step 2 title","text":"服务层","textPreview":"服务层","textChars":3,"textLines":1,"bbox":[422,256,178,28]}
+{"kind":"textbox","slide":4,"id":"24","role":"flow step 2 body","text":"Spring Boot + Security + JWT\nMyBatis + WebSocket 负责核心业务与协作。","textPreview":"Spring Boot + Security + JWT | MyBatis + WebSocket 负责核心业务与协作。","textChars":59,"textLines":2,"bbox":[380,294,220,122]}
+{"kind":"shape","slide":4,"id":"25","role":"flow arrow 2","shapeType":"rightArrow","bbox":[627,324,24,22]}
+{"kind":"shape","slide":4,"id":"26","role":"flow step 3 panel","shapeType":"roundRect","bbox":[660,238,256,194]}
+{"kind":"shape","slide":4,"id":"27","role":"flow step 3 accent","shapeType":"rect","bbox":[660,238,256,7]}
+{"kind":"shape","slide":4,"id":"28","role":"flow step 3 badge","shapeType":"ellipse","bbox":[678,254,30,30]}
+{"kind":"textbox","slide":4,"id":"29","role":"flow step 3 badge text","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[678,255,30,28]}
+{"kind":"textbox","slide":4,"id":"30","role":"flow step 3 title","text":"AI 层","textPreview":"AI 层","textChars":4,"textLines":1,"bbox":[720,256,178,28]}
+{"kind":"textbox","slide":4,"id":"31","role":"flow step 3 body","text":"LangChain4j + OpenAI 兼容模型\n支持 SSE 流式研究对话。","textPreview":"LangChain4j + OpenAI 兼容模型 | 支持 SSE 流式研究对话。","textChars":40,"textLines":2,"bbox":[678,294,220,122]}
+{"kind":"shape","slide":4,"id":"32","role":"flow arrow 3","shapeType":"rightArrow","bbox":[925,324,24,22]}
+{"kind":"shape","slide":4,"id":"33","role":"flow step 4 panel","shapeType":"roundRect","bbox":[958,238,256,194]}
+{"kind":"shape","slide":4,"id":"34","role":"flow step 4 accent","shapeType":"rect","bbox":[958,238,256,7]}
+{"kind":"shape","slide":4,"id":"35","role":"flow step 4 badge","shapeType":"ellipse","bbox":[976,254,30,30]}
+{"kind":"textbox","slide":4,"id":"36","role":"flow step 4 badge text","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[976,255,30,28]}
+{"kind":"textbox","slide":4,"id":"37","role":"flow step 4 title","text":"数据层","textPreview":"数据层","textChars":3,"textLines":1,"bbox":[1018,256,178,28]}
+{"kind":"textbox","slide":4,"id":"38","role":"flow step 4 body","text":"MySQL 生产库，H2 测试库\n论文文件采用本地存储，数据库保存元信息。","textPreview":"MySQL 生产库，H2 测试库 | 论文文件采用本地存储，数据库保存元信息。","textChars":37,"textLines":2,"bbox":[976,294,220,122]}
+{"kind":"textbox","slide":4,"id":"39","role":"architecture protocol label","text":"系统交互方式","textPreview":"系统交互方式","textChars":6,"textLines":1,"bbox":[64,466,160,22]}
+{"kind":"shape","slide":4,"id":"40","role":"tag 1","shapeType":"roundRect","bbox":[64,502,82,28]}
+{"kind":"textbox","slide":4,"id":"41","role":"tag text 1","text":"REST","textPreview":"REST","textChars":4,"textLines":1,"bbox":[76,508,58,16]}
+{"kind":"shape","slide":4,"id":"42","role":"tag 2","shapeType":"roundRect","bbox":[158,502,162,28]}
+{"kind":"textbox","slide":4,"id":"43","role":"tag text 2","text":"multipart 上传","textPreview":"multipart 上传","textChars":12,"textLines":1,"bbox":[170,508,138,16]}
+{"kind":"shape","slide":4,"id":"44","role":"tag 3","shapeType":"roundRect","bbox":[332,502,118,28]}
+{"kind":"textbox","slide":4,"id":"45","role":"tag text 3","text":"SSE 流式返回","textPreview":"SSE 流式返回","textChars":8,"textLines":1,"bbox":[344,508,94,16]}
+{"kind":"shape","slide":4,"id":"46","role":"tag 4","shapeType":"roundRect","bbox":[462,502,184,28]}
+{"kind":"textbox","slide":4,"id":"47","role":"tag text 4","text":"WebSocket 协作消息","textPreview":"WebSocket 协作消息","textChars":14,"textLines":1,"bbox":[474,508,160,16]}
+{"kind":"shape","slide":4,"id":"48","role":"callout: 设计原则","shapeType":"roundRect","bbox":[712,462,504,128]}
+{"kind":"shape","slide":4,"id":"49","role":"callout accent: 设计原则","shapeType":"rect","bbox":[712,462,7,128]}
+{"kind":"textbox","slide":4,"id":"50","role":"callout title: 设计原则","text":"设计原则","textPreview":"设计原则","textChars":4,"textLines":1,"bbox":[730,476,476,24]}
+{"kind":"textbox","slide":4,"id":"51","role":"callout body: 设计原则","text":"业务优先：AI 服务于科研协作闭环。\n上下文优先：围绕当前项目和当前论文工作。\n可验证优先：结果要能回到原文和测试中确认。","textPreview":"业务优先：AI 服务于科研协作闭环。 | 上下文优先：围绕当前项目和当前论文工作。 | 可验证优先：结果要能回到原文和测试中确认。","textChars":61,"textLines":3,"bbox":[730,506,476,72]}
+{"kind":"shape","slide":4,"id":"52","role":"bottom claim panel","shapeType":"roundRect","bbox":[64,654,1152,42]}
+{"kind":"textbox","slide":4,"id":"53","role":"bottom claim","text":"前端、后端、AI、数据和文件存储共同支撑同一条科研协作链路。","textPreview":"前端、后端、AI、数据和文件存储共同支撑同一条科研协作链路。","textChars":30,"textLines":1,"bbox":[84,664,1112,20]}
+{"kind":"shape","slide":5,"id":"2","role":"top stripe","shapeType":"rect","bbox":[0,0,1280,12]}
+{"kind":"shape","slide":5,"id":"3","role":"decor blob","shapeType":"ellipse","bbox":[-110,-60,280,280]}
+{"kind":"shape","slide":5,"id":"4","role":"decor blob","shapeType":"ellipse","bbox":[1040,-120,340,340]}
+{"kind":"shape","slide":5,"id":"5","role":"decor blob","shapeType":"ellipse","bbox":[1020,530,320,320]}
+{"kind":"shape","slide":5,"id":"6","role":"section pill","shapeType":"roundRect","bbox":[64,30,128,34]}
+{"kind":"textbox","slide":5,"id":"7","role":"section label","text":"功能","textPreview":"功能","textChars":2,"textLines":1,"bbox":[78,35,100,22]}
+{"kind":"textbox","slide":5,"id":"8","role":"slide number","text":"05 / 10","textPreview":"05 / 10","textChars":7,"textLines":1,"bbox":[1120,34,96,24]}
+{"kind":"textbox","slide":5,"id":"9","role":"title","text":"核心功能模块","textPreview":"核心功能模块","textChars":6,"textLines":1,"bbox":[64,78,760,64]}
+{"kind":"textbox","slide":5,"id":"10","role":"subtitle","text":"围绕“项目 - 文献 - 讨论 - 看板”构建科研协作闭环。","textPreview":"围绕“项目 - 文献 - 讨论 - 看板”构建科研协作闭环。","textChars":30,"textLines":1,"bbox":[66,136,860,46]}
+{"kind":"shape","slide":5,"id":"11","role":"header rule","shapeType":"rect","bbox":[64,190,1152,1]}
+{"kind":"shape","slide":5,"id":"12","role":"feature 1 panel","shapeType":"roundRect","bbox":[64,224,292,118]}
+{"kind":"shape","slide":5,"id":"13","role":"feature 1 accent","shapeType":"rect","bbox":[64,224,292,7]}
+{"kind":"shape","slide":5,"id":"14","role":"feature 1 badge","shapeType":"ellipse","bbox":[82,240,30,30]}
+{"kind":"textbox","slide":5,"id":"15","role":"feature 1 badge text","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[82,241,30,28]}
+{"kind":"textbox","slide":5,"id":"16","role":"feature 1 title","text":"认证与权限","textPreview":"认证与权限","textChars":5,"textLines":1,"bbox":[124,242,214,28]}
+{"kind":"textbox","slide":5,"id":"17","role":"feature 1 body","text":"注册 / 登录 / JWT 鉴权\n受限接口访问控制。","textPreview":"注册 / 登录 / JWT 鉴权 | 受限接口访问控制。","textChars":26,"textLines":2,"bbox":[82,280,256,46]}
+{"kind":"shape","slide":5,"id":"18","role":"feature 2 panel","shapeType":"roundRect","bbox":[374,224,292,118]}
+{"kind":"shape","slide":5,"id":"19","role":"feature 2 accent","shapeType":"rect","bbox":[374,224,292,7]}
+{"kind":"shape","slide":5,"id":"20","role":"feature 2 badge","shapeType":"ellipse","bbox":[392,240,30,30]}
+{"kind":"textbox","slide":5,"id":"21","role":"feature 2 badge text","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[392,241,30,28]}
+{"kind":"textbox","slide":5,"id":"22","role":"feature 2 title","text":"项目管理","textPreview":"项目管理","textChars":4,"textLines":1,"bbox":[434,242,214,28]}
+{"kind":"textbox","slide":5,"id":"23","role":"feature 2 body","text":"创建 / 重命名 / 删除\n成员邀请与协作管理。","textPreview":"创建 / 重命名 / 删除 | 成员邀请与协作管理。","textChars":24,"textLines":2,"bbox":[392,280,256,46]}
+{"kind":"shape","slide":5,"id":"24","role":"feature 3 panel","shapeType":"roundRect","bbox":[64,360,292,118]}
+{"kind":"shape","slide":5,"id":"25","role":"feature 3 accent","shapeType":"rect","bbox":[64,360,292,7]}
+{"kind":"shape","slide":5,"id":"26","role":"feature 3 badge","shapeType":"ellipse","bbox":[82,376,30,30]}
+{"kind":"textbox","slide":5,"id":"27","role":"feature 3 badge text","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[82,377,30,28]}
+{"kind":"textbox","slide":5,"id":"28","role":"feature 3 title","text":"文献库","textPreview":"文献库","textChars":3,"textLines":1,"bbox":[124,378,214,28]}
+{"kind":"textbox","slide":5,"id":"29","role":"feature 3 body","text":"上传 / 分类 / 搜索\n重命名 / 删除 / 下载。","textPreview":"上传 / 分类 / 搜索 | 重命名 / 删除 / 下载。","textChars":27,"textLines":2,"bbox":[82,416,256,46]}
+{"kind":"shape","slide":5,"id":"30","role":"feature 4 panel","shapeType":"roundRect","bbox":[374,360,292,118]}
+{"kind":"shape","slide":5,"id":"31","role":"feature 4 accent","shapeType":"rect","bbox":[374,360,292,7]}
+{"kind":"shape","slide":5,"id":"32","role":"feature 4 badge","shapeType":"ellipse","bbox":[392,376,30,30]}
+{"kind":"textbox","slide":5,"id":"33","role":"feature 4 badge text","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[392,377,30,28]}
+{"kind":"textbox","slide":5,"id":"34","role":"feature 4 title","text":"论文预览","textPreview":"论文预览","textChars":4,"textLines":1,"bbox":[434,378,214,28]}
+{"kind":"textbox","slide":5,"id":"35","role":"feature 4 body","text":"Markdown 直显\nPDF 预览两种方式。","textPreview":"Markdown 直显 | PDF 预览两种方式。","textChars":23,"textLines":2,"bbox":[392,416,256,46]}
+{"kind":"shape","slide":5,"id":"36","role":"feature 5 panel","shapeType":"roundRect","bbox":[64,496,292,118]}
+{"kind":"shape","slide":5,"id":"37","role":"feature 5 accent","shapeType":"rect","bbox":[64,496,292,7]}
+{"kind":"shape","slide":5,"id":"38","role":"feature 5 badge","shapeType":"ellipse","bbox":[82,512,30,30]}
+{"kind":"textbox","slide":5,"id":"39","role":"feature 5 badge text","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[82,513,30,28]}
+{"kind":"textbox","slide":5,"id":"40","role":"feature 5 title","text":"评论协作","textPreview":"评论协作","textChars":4,"textLines":1,"bbox":[124,514,214,28]}
+{"kind":"textbox","slide":5,"id":"41","role":"feature 5 body","text":"普通评论、@AI、阅读留痕\n把讨论和原文连接起来。","textPreview":"普通评论、@AI、阅读留痕 | 把讨论和原文连接起来。","textChars":25,"textLines":2,"bbox":[82,552,256,46]}
+{"kind":"shape","slide":5,"id":"42","role":"feature 6 panel","shapeType":"roundRect","bbox":[374,496,292,118]}
+{"kind":"shape","slide":5,"id":"43","role":"feature 6 accent","shapeType":"rect","bbox":[374,496,292,7]}
+{"kind":"shape","slide":5,"id":"44","role":"feature 6 badge","shapeType":"ellipse","bbox":[392,512,30,30]}
+{"kind":"textbox","slide":5,"id":"45","role":"feature 6 badge text","text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[392,513,30,28]}
+{"kind":"textbox","slide":5,"id":"46","role":"feature 6 title","text":"仪表盘","textPreview":"仪表盘","textChars":3,"textLines":1,"bbox":[434,514,214,28]}
+{"kind":"textbox","slide":5,"id":"47","role":"feature 6 body","text":"项目数量、文献数量、活跃度\n趋势和关键词图谱展示。","textPreview":"项目数量、文献数量、活跃度 | 趋势和关键词图谱展示。","textChars":25,"textLines":2,"bbox":[392,552,256,46]}
+{"kind":"shape","slide":5,"id":"48","role":"placeholder: 请插入：功能页拼图","shapeType":"roundRect","bbox":[678,224,538,420]}
+{"kind":"shape","slide":5,"id":"49","role":"placeholder accent: 请插入：功能页拼图","shapeType":"rect","bbox":[678,224,538,7]}
+{"kind":"shape","slide":5,"id":"50","role":"placeholder label: 请插入：功能页拼图","shapeType":"roundRect","bbox":[694,242,150,28]}
+{"kind":"textbox","slide":5,"id":"51","role":"placeholder title: 请插入：功能页拼图","text":"请插入：功能页拼图","textPreview":"请插入：功能页拼图","textChars":9,"textLines":1,"bbox":[706,247,126,16]}
+{"kind":"textbox","slide":5,"id":"52","role":"placeholder body: 请插入：功能页拼图","text":"登录 / 注册页\n工作台首页\n文献库页\n论文预览页\n评论协作页\nAI 对话页","textPreview":"登录 / 注册页 | 工作台首页 | 文献库页 | 论文预览页 | 评论协作页 | AI 对话页","textChars":38,"textLines":6,"bbox":[696,288,502,334]}
+{"kind":"textbox","slide":5,"id":"53","role":"function screenshot note","text":"建议图片","textPreview":"建议图片","textChars":4,"textLines":1,"bbox":[694,616,100,20]}
+{"kind":"textbox","slide":5,"id":"54","role":"function screenshot list","text":"登录 / 注册页 · 首页 · 文献库页 · 论文预览页 · 评论页 · AI 对话页","textPreview":"登录 / 注册页 · 首页 · 文献库页 · 论文预览页 · 评论页 · AI 对话页","textChars":43,"textLines":1,"bbox":[694,638,494,20]}
+{"kind":"shape","slide":5,"id":"55","role":"bottom claim panel","shapeType":"roundRect","bbox":[64,654,1152,42]}
+{"kind":"textbox","slide":5,"id":"56","role":"bottom claim","text":"这些功能共同把“找文献 - 读文献 - 讨论 - 总结”放进同一个工作台。","textPreview":"这些功能共同把“找文献 - 读文献 - 讨论 - 总结”放进同一个工作台。","textChars":37,"textLines":1,"bbox":[84,664,1112,20]}
+{"kind":"shape","slide":6,"id":"2","role":"top stripe","shapeType":"rect","bbox":[0,0,1280,12]}
+{"kind":"shape","slide":6,"id":"3","role":"decor blob","shapeType":"ellipse","bbox":[-110,-60,280,280]}
+{"kind":"shape","slide":6,"id":"4","role":"decor blob","shapeType":"ellipse","bbox":[1040,-120,340,340]}
+{"kind":"shape","slide":6,"id":"5","role":"decor blob","shapeType":"ellipse","bbox":[1020,530,320,320]}
+{"kind":"shape","slide":6,"id":"6","role":"section pill","shapeType":"roundRect","bbox":[64,30,128,34]}
+{"kind":"textbox","slide":6,"id":"7","role":"section label","text":"AI","textPreview":"AI","textChars":2,"textLines":1,"bbox":[78,35,100,22]}
+{"kind":"textbox","slide":6,"id":"8","role":"slide number","text":"06 / 10","textPreview":"06 / 10","textChars":7,"textLines":1,"bbox":[1120,34,96,24]}
+{"kind":"textbox","slide":6,"id":"9","role":"title","text":"AI 能力矩阵","textPreview":"AI 能力矩阵","textChars":7,"textLines":1,"bbox":[64,78,760,64]}
+{"kind":"textbox","slide":6,"id":"10","role":"subtitle","text":"AI 不是装饰功能，而是嵌入论文理解和协作动作。","textPreview":"AI 不是装饰功能，而是嵌入论文理解和协作动作。","textChars":24,"textLines":1,"bbox":[66,136,860,46]}
+{"kind":"shape","slide":6,"id":"11","role":"header rule","shapeType":"rect","bbox":[64,190,1152,1]}
+{"kind":"shape","slide":6,"id":"12","role":"ai 1 panel","shapeType":"roundRect","bbox":[64,224,344,118]}
+{"kind":"shape","slide":6,"id":"13","role":"ai 1 accent","shapeType":"rect","bbox":[64,224,344,7]}
+{"kind":"shape","slide":6,"id":"14","role":"ai 1 badge","shapeType":"ellipse","bbox":[82,240,30,30]}
+{"kind":"textbox","slide":6,"id":"15","role":"ai 1 badge text","text":"A1","textPreview":"A1","textChars":2,"textLines":1,"bbox":[82,241,30,28]}
+{"kind":"textbox","slide":6,"id":"16","role":"ai 1 title","text":"流式研究对话","textPreview":"流式研究对话","textChars":6,"textLines":1,"bbox":[124,242,266,28]}
+{"kind":"textbox","slide":6,"id":"17","role":"ai 1 body","text":"围绕项目或论文上下文逐段返回\n边看边判断，避免一次性长输出。","textPreview":"围绕项目或论文上下文逐段返回 | 边看边判断，避免一次性长输出。","textChars":30,"textLines":2,"bbox":[82,280,308,46]}
+{"kind":"shape","slide":6,"id":"18","role":"ai 2 panel","shapeType":"roundRect","bbox":[426,224,344,118]}
+{"kind":"shape","slide":6,"id":"19","role":"ai 2 accent","shapeType":"rect","bbox":[426,224,344,7]}
+{"kind":"shape","slide":6,"id":"20","role":"ai 2 badge","shapeType":"ellipse","bbox":[444,240,30,30]}
+{"kind":"textbox","slide":6,"id":"21","role":"ai 2 badge text","text":"A2","textPreview":"A2","textChars":2,"textLines":1,"bbox":[444,241,30,28]}
+{"kind":"textbox","slide":6,"id":"22","role":"ai 2 title","text":"论文摘要","textPreview":"论文摘要","textChars":4,"textLines":1,"bbox":[486,242,266,28]}
+{"kind":"textbox","slide":6,"id":"23","role":"ai 2 body","text":"从论文内容里提炼核心结论\n帮助快速判断是否值得深入阅读。","textPreview":"从论文内容里提炼核心结论 | 帮助快速判断是否值得深入阅读。","textChars":28,"textLines":2,"bbox":[444,280,308,46]}
+{"kind":"shape","slide":6,"id":"24","role":"ai 3 panel","shapeType":"roundRect","bbox":[788,224,344,118]}
+{"kind":"shape","slide":6,"id":"25","role":"ai 3 accent","shapeType":"rect","bbox":[788,224,344,7]}
+{"kind":"shape","slide":6,"id":"26","role":"ai 3 badge","shapeType":"ellipse","bbox":[806,240,30,30]}
+{"kind":"textbox","slide":6,"id":"27","role":"ai 3 badge text","text":"A3","textPreview":"A3","textChars":2,"textLines":1,"bbox":[806,241,30,28]}
+{"kind":"textbox","slide":6,"id":"28","role":"ai 3 title","text":"基于文献问答","textPreview":"基于文献问答","textChars":6,"textLines":1,"bbox":[848,242,266,28]}
+{"kind":"textbox","slide":6,"id":"29","role":"ai 3 body","text":"结合当前论文内容回答问题\n结果可以回到原文中核对。","textPreview":"结合当前论文内容回答问题 | 结果可以回到原文中核对。","textChars":25,"textLines":2,"bbox":[806,280,308,46]}
+{"kind":"shape","slide":6,"id":"30","role":"ai 4 panel","shapeType":"roundRect","bbox":[224,360,332,118]}
+{"kind":"shape","slide":6,"id":"31","role":"ai 4 accent","shapeType":"rect","bbox":[224,360,332,7]}
+{"kind":"shape","slide":6,"id":"32","role":"ai 4 badge","shapeType":"ellipse","bbox":[242,376,30,30]}
+{"kind":"textbox","slide":6,"id":"33","role":"ai 4 badge text","text":"A4","textPreview":"A4","textChars":2,"textLines":1,"bbox":[242,377,30,28]}
+{"kind":"textbox","slide":6,"id":"34","role":"ai 4 title","text":"翻译与解释","textPreview":"翻译与解释","textChars":5,"textLines":1,"bbox":[284,378,254,28]}
+{"kind":"textbox","slide":6,"id":"35","role":"ai 4 body","text":"支持翻译、解释、润色、关键词\n降低跨语言阅读与整理成本。","textPreview":"支持翻译、解释、润色、关键词 | 降低跨语言阅读与整理成本。","textChars":28,"textLines":2,"bbox":[242,416,296,46]}
+{"kind":"shape","slide":6,"id":"36","role":"ai 5 panel","shapeType":"roundRect","bbox":[548,360,332,118]}
+{"kind":"shape","slide":6,"id":"37","role":"ai 5 accent","shapeType":"rect","bbox":[548,360,332,7]}
+{"kind":"shape","slide":6,"id":"38","role":"ai 5 badge","shapeType":"ellipse","bbox":[566,376,30,30]}
+{"kind":"textbox","slide":6,"id":"39","role":"ai 5 badge text","text":"A5","textPreview":"A5","textChars":2,"textLines":1,"bbox":[566,377,30,28]}
+{"kind":"textbox","slide":6,"id":"40","role":"ai 5 title","text":"公式转 LaTeX","textPreview":"公式转 LaTeX","textChars":9,"textLines":1,"bbox":[608,378,254,28]}
+{"kind":"textbox","slide":6,"id":"41","role":"ai 5 body","text":"把公式图片或提示转成可编辑表达式\n便于继续写作和复用。","textPreview":"把公式图片或提示转成可编辑表达式 | 便于继续写作和复用。","textChars":27,"textLines":2,"bbox":[566,416,296,46]}
+{"kind":"shape","slide":6,"id":"42","role":"callout: 当前实现范围","shapeType":"roundRect","bbox":[900,360,276,118]}
+{"kind":"shape","slide":6,"id":"43","role":"callout accent: 当前实现范围","shapeType":"rect","bbox":[900,360,7,118]}
+{"kind":"textbox","slide":6,"id":"44","role":"callout title: 当前实现范围","text":"当前实现范围","textPreview":"当前实现范围","textChars":6,"textLines":1,"bbox":[918,374,248,24]}
+{"kind":"textbox","slide":6,"id":"45","role":"callout body: 当前实现范围","text":"summary / explain / translate\npolish / keywords / qa / latex","textPreview":"summary / explain / translate | polish / keywords / qa / latex","textChars":60,"textLines":2,"bbox":[918,404,248,62]}
+{"kind":"shape","slide":6,"id":"46","role":"callout: 统一特点","shapeType":"roundRect","bbox":[900,500,276,120]}
+{"kind":"shape","slide":6,"id":"47","role":"callout accent: 统一特点","shapeType":"rect","bbox":[900,500,7,120]}
+{"kind":"textbox","slide":6,"id":"48","role":"callout title: 统一特点","text":"统一特点","textPreview":"统一特点","textChars":4,"textLines":1,"bbox":[918,514,248,24]}
+{"kind":"textbox","slide":6,"id":"49","role":"callout body: 统一特点","text":"围绕项目 / 论文上下文工作\n结果可回到原文、评论和测试中验证","textPreview":"围绕项目 / 论文上下文工作 | 结果可回到原文、评论和测试中验证","textChars":31,"textLines":2,"bbox":[918,544,248,64]}
+{"kind":"shape","slide":6,"id":"50","role":"bottom claim panel","shapeType":"roundRect","bbox":[64,654,1152,42]}
+{"kind":"textbox","slide":6,"id":"51","role":"bottom claim","text":"AI 不是单独按钮，而是分布在研究阅读、讨论和写作动作中的辅助能力。","textPreview":"AI 不是单独按钮，而是分布在研究阅读、讨论和写作动作中的辅助能力。","textChars":34,"textLines":1,"bbox":[84,664,1112,20]}
+{"kind":"shape","slide":7,"id":"2","role":"top stripe","shapeType":"rect","bbox":[0,0,1280,12]}
+{"kind":"shape","slide":7,"id":"3","role":"decor blob","shapeType":"ellipse","bbox":[-110,-60,280,280]}
+{"kind":"shape","slide":7,"id":"4","role":"decor blob","shapeType":"ellipse","bbox":[1040,-120,340,340]}
+{"kind":"shape","slide":7,"id":"5","role":"decor blob","shapeType":"ellipse","bbox":[1020,530,320,320]}
+{"kind":"shape","slide":7,"id":"6","role":"section pill","shapeType":"roundRect","bbox":[64,30,128,34]}
+{"kind":"textbox","slide":7,"id":"7","role":"section label","text":"工作流","textPreview":"工作流","textChars":3,"textLines":1,"bbox":[78,35,100,22]}
+{"kind":"textbox","slide":7,"id":"8","role":"slide number","text":"07 / 10","textPreview":"07 / 10","textChars":7,"textLines":1,"bbox":[1120,34,96,24]}
+{"kind":"textbox","slide":7,"id":"9","role":"title","text":"AI 工作流与可控性","textPreview":"AI 工作流与可控性","textChars":10,"textLines":1,"bbox":[64,78,760,64]}
+{"kind":"textbox","slide":7,"id":"10","role":"subtitle","text":"AI 不是自由生成器，而是被上下文、流程和人工确认共同约束。","textPreview":"AI 不是自由生成器，而是被上下文、流程和人工确认共同约束。","textChars":30,"textLines":1,"bbox":[66,136,860,46]}
+{"kind":"shape","slide":7,"id":"11","role":"header rule","shapeType":"rect","bbox":[64,190,1152,1]}
+{"kind":"shape","slide":7,"id":"12","role":"flow step 1 panel","shapeType":"roundRect","bbox":[64,226,196,112]}
+{"kind":"shape","slide":7,"id":"13","role":"flow step 1 accent","shapeType":"rect","bbox":[64,226,196,7]}
+{"kind":"shape","slide":7,"id":"14","role":"flow step 1 badge","shapeType":"ellipse","bbox":[82,242,30,30]}
+{"kind":"textbox","slide":7,"id":"15","role":"flow step 1 badge text","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[82,243,30,28]}
+{"kind":"textbox","slide":7,"id":"16","role":"flow step 1 title","text":"用户发起提问","textPreview":"用户发起提问","textChars":6,"textLines":1,"bbox":[124,244,118,28]}
+{"kind":"textbox","slide":7,"id":"17","role":"flow step 1 body","text":"在项目页或论文页中提出问题\n输入有明确业务上下文。","textPreview":"在项目页或论文页中提出问题 | 输入有明确业务上下文。","textChars":25,"textLines":2,"bbox":[82,282,160,40]}
+{"kind":"shape","slide":7,"id":"18","role":"flow arrow 1","shapeType":"rightArrow","bbox":[269,271,24,22]}
+{"kind":"shape","slide":7,"id":"19","role":"flow step 2 panel","shapeType":"roundRect","bbox":[302,226,196,112]}
+{"kind":"shape","slide":7,"id":"20","role":"flow step 2 accent","shapeType":"rect","bbox":[302,226,196,7]}
+{"kind":"shape","slide":7,"id":"21","role":"flow step 2 badge","shapeType":"ellipse","bbox":[320,242,30,30]}
+{"kind":"textbox","slide":7,"id":"22","role":"flow step 2 badge text","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[320,243,30,28]}
+{"kind":"textbox","slide":7,"id":"23","role":"flow step 2 title","text":"系统组装上下文","textPreview":"系统组装上下文","textChars":7,"textLines":1,"bbox":[362,244,118,28]}
+{"kind":"textbox","slide":7,"id":"24","role":"flow step 2 body","text":"读取项目、论文、选择文本和用户输入\n组装成模型可用提示。","textPreview":"读取项目、论文、选择文本和用户输入 | 组装成模型可用提示。","textChars":28,"textLines":2,"bbox":[320,282,160,40]}
+{"kind":"shape","slide":7,"id":"25","role":"flow arrow 2","shapeType":"rightArrow","bbox":[507,271,24,22]}
+{"kind":"shape","slide":7,"id":"26","role":"flow step 3 panel","shapeType":"roundRect","bbox":[540,226,196,112]}
+{"kind":"shape","slide":7,"id":"27","role":"flow step 3 accent","shapeType":"rect","bbox":[540,226,196,7]}
+{"kind":"shape","slide":7,"id":"28","role":"flow step 3 badge","shapeType":"ellipse","bbox":[558,242,30,30]}
+{"kind":"textbox","slide":7,"id":"29","role":"flow step 3 badge text","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[558,243,30,28]}
+{"kind":"textbox","slide":7,"id":"30","role":"flow step 3 title","text":"LangChain4j 调用模型","textPreview":"LangChain4j 调用模型","textChars":16,"textLines":1,"bbox":[600,244,118,28]}
+{"kind":"textbox","slide":7,"id":"31","role":"flow step 3 body","text":"使用 OpenAI 兼容模型生成内容\n并通过 SSE 逐段返回。","textPreview":"使用 OpenAI 兼容模型生成内容 | 并通过 SSE 逐段返回。","textChars":32,"textLines":2,"bbox":[558,282,160,40]}
+{"kind":"shape","slide":7,"id":"32","role":"flow arrow 3","shapeType":"rightArrow","bbox":[745,271,24,22]}
+{"kind":"shape","slide":7,"id":"33","role":"flow step 4 panel","shapeType":"roundRect","bbox":[778,226,196,112]}
+{"kind":"shape","slide":7,"id":"34","role":"flow step 4 accent","shapeType":"rect","bbox":[778,226,196,7]}
+{"kind":"shape","slide":7,"id":"35","role":"flow step 4 badge","shapeType":"ellipse","bbox":[796,242,30,30]}
+{"kind":"textbox","slide":7,"id":"36","role":"flow step 4 badge text","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[796,243,30,28]}
+{"kind":"textbox","slide":7,"id":"37","role":"flow step 4 title","text":"用户人工确认","textPreview":"用户人工确认","textChars":6,"textLines":1,"bbox":[838,244,118,28]}
+{"kind":"textbox","slide":7,"id":"38","role":"flow step 4 body","text":"用户判断答案是否可用\n必要时回看原文再编辑。","textPreview":"用户判断答案是否可用 | 必要时回看原文再编辑。","textChars":22,"textLines":2,"bbox":[796,282,160,40]}
+{"kind":"shape","slide":7,"id":"39","role":"flow arrow 4","shapeType":"rightArrow","bbox":[983,271,24,22]}
+{"kind":"shape","slide":7,"id":"40","role":"flow step 5 panel","shapeType":"roundRect","bbox":[1016,226,196,112]}
+{"kind":"shape","slide":7,"id":"41","role":"flow step 5 accent","shapeType":"rect","bbox":[1016,226,196,7]}
+{"kind":"shape","slide":7,"id":"42","role":"flow step 5 badge","shapeType":"ellipse","bbox":[1034,242,30,30]}
+{"kind":"textbox","slide":7,"id":"43","role":"flow step 5 badge text","text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[1034,243,30,28]}
+{"kind":"textbox","slide":7,"id":"44","role":"flow step 5 title","text":"结果留痕","textPreview":"结果留痕","textChars":4,"textLines":1,"bbox":[1076,244,118,28]}
+{"kind":"textbox","slide":7,"id":"45","role":"flow step 5 body","text":"沉淀到评论、摘要、问答记录\n方便后续复盘和协作。","textPreview":"沉淀到评论、摘要、问答记录 | 方便后续复盘和协作。","textChars":24,"textLines":2,"bbox":[1034,282,160,40]}
+{"kind":"textbox","slide":7,"id":"46","role":"control label","text":"可控性设计","textPreview":"可控性设计","textChars":5,"textLines":1,"bbox":[64,370,160,22]}
+{"kind":"shape","slide":7,"id":"47","role":"control 1 panel","shapeType":"roundRect","bbox":[64,404,266,104]}
+{"kind":"shape","slide":7,"id":"48","role":"control 1 accent","shapeType":"rect","bbox":[64,404,266,7]}
+{"kind":"shape","slide":7,"id":"49","role":"control 1 badge","shapeType":"ellipse","bbox":[82,420,30,30]}
+{"kind":"textbox","slide":7,"id":"50","role":"control 1 badge text","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[82,421,30,28]}
+{"kind":"textbox","slide":7,"id":"51","role":"control 1 title","text":"上下文优先","textPreview":"上下文优先","textChars":5,"textLines":1,"bbox":[124,422,188,28]}
+{"kind":"textbox","slide":7,"id":"52","role":"control 1 body","text":"答案围绕当前项目或论文，不做脱离业务的空泛回复。","textPreview":"答案围绕当前项目或论文，不做脱离业务的空泛回复。","textChars":24,"textLines":1,"bbox":[82,460,230,32]}
+{"kind":"shape","slide":7,"id":"53","role":"control 2 panel","shapeType":"roundRect","bbox":[352,404,266,104]}
+{"kind":"shape","slide":7,"id":"54","role":"control 2 accent","shapeType":"rect","bbox":[352,404,266,7]}
+{"kind":"shape","slide":7,"id":"55","role":"control 2 badge","shapeType":"ellipse","bbox":[370,420,30,30]}
+{"kind":"textbox","slide":7,"id":"56","role":"control 2 badge text","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[370,421,30,28]}
+{"kind":"textbox","slide":7,"id":"57","role":"control 2 title","text":"流式呈现","textPreview":"流式呈现","textChars":4,"textLines":1,"bbox":[412,422,188,28]}
+{"kind":"textbox","slide":7,"id":"58","role":"control 2 body","text":"边生成边展示，提升交互自然度，也方便及时中断。","textPreview":"边生成边展示，提升交互自然度，也方便及时中断。","textChars":23,"textLines":1,"bbox":[370,460,230,32]}
+{"kind":"shape","slide":7,"id":"59","role":"control 3 panel","shapeType":"roundRect","bbox":[640,404,266,104]}
+{"kind":"shape","slide":7,"id":"60","role":"control 3 accent","shapeType":"rect","bbox":[640,404,266,7]}
+{"kind":"shape","slide":7,"id":"61","role":"control 3 badge","shapeType":"ellipse","bbox":[658,420,30,30]}
+{"kind":"textbox","slide":7,"id":"62","role":"control 3 badge text","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[658,421,30,28]}
+{"kind":"textbox","slide":7,"id":"63","role":"control 3 title","text":"安全渲染","textPreview":"安全渲染","textChars":4,"textLines":1,"bbox":[700,422,188,28]}
+{"kind":"textbox","slide":7,"id":"64","role":"control 3 body","text":"Markdown 先清洗再展示，降低富文本注入风险。","textPreview":"Markdown 先清洗再展示，降低富文本注入风险。","textChars":26,"textLines":1,"bbox":[658,460,230,32]}
+{"kind":"shape","slide":7,"id":"65","role":"control 4 panel","shapeType":"roundRect","bbox":[928,404,266,104]}
+{"kind":"shape","slide":7,"id":"66","role":"control 4 accent","shapeType":"rect","bbox":[928,404,266,7]}
+{"kind":"shape","slide":7,"id":"67","role":"control 4 badge","shapeType":"ellipse","bbox":[946,420,30,30]}
+{"kind":"textbox","slide":7,"id":"68","role":"control 4 badge text","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[946,421,30,28]}
+{"kind":"textbox","slide":7,"id":"69","role":"control 4 title","text":"可回溯留痕","textPreview":"可回溯留痕","textChars":5,"textLines":1,"bbox":[988,422,188,28]}
+{"kind":"textbox","slide":7,"id":"70","role":"control 4 body","text":"关键结论最终回到原文、评论和测试里验证。","textPreview":"关键结论最终回到原文、评论和测试里验证。","textChars":20,"textLines":1,"bbox":[946,460,230,32]}
+{"kind":"shape","slide":7,"id":"71","role":"callout: 验证闭环","shapeType":"roundRect","bbox":[64,534,1152,86]}
+{"kind":"shape","slide":7,"id":"72","role":"callout accent: 验证闭环","shapeType":"rect","bbox":[64,534,7,86]}
+{"kind":"textbox","slide":7,"id":"73","role":"callout title: 验证闭环","text":"验证闭环","textPreview":"验证闭环","textChars":4,"textLines":1,"bbox":[82,548,1124,24]}
+{"kind":"textbox","slide":7,"id":"74","role":"callout body: 验证闭环","text":"所有关键结论都可以回到原文、评论和测试里确认，AI 输出不直接替代人工判断。","textPreview":"所有关键结论都可以回到原文、评论和测试里确认，AI 输出不直接替代人工判断。","textChars":38,"textLines":1,"bbox":[82,578,1124,30]}
+{"kind":"shape","slide":7,"id":"75","role":"bottom claim panel","shapeType":"roundRect","bbox":[64,654,1152,42]}
+{"kind":"textbox","slide":7,"id":"76","role":"bottom claim","text":"AI 结果先流式展示，再由用户人工确认并沉淀到评论、摘要或问答记录中。","textPreview":"AI 结果先流式展示，再由用户人工确认并沉淀到评论、摘要或问答记录中。","textChars":35,"textLines":1,"bbox":[84,664,1112,20]}
+{"kind":"shape","slide":8,"id":"2","role":"top stripe","shapeType":"rect","bbox":[0,0,1280,12]}
+{"kind":"shape","slide":8,"id":"3","role":"decor blob","shapeType":"ellipse","bbox":[-110,-60,280,280]}
+{"kind":"shape","slide":8,"id":"4","role":"decor blob","shapeType":"ellipse","bbox":[1040,-120,340,340]}
+{"kind":"shape","slide":8,"id":"5","role":"decor blob","shapeType":"ellipse","bbox":[1020,530,320,320]}
+{"kind":"shape","slide":8,"id":"6","role":"section pill","shapeType":"roundRect","bbox":[64,30,128,34]}
+{"kind":"textbox","slide":8,"id":"7","role":"section label","text":"技术","textPreview":"技术","textChars":2,"textLines":1,"bbox":[78,35,100,22]}
+{"kind":"textbox","slide":8,"id":"8","role":"slide number","text":"08 / 10","textPreview":"08 / 10","textChars":7,"textLines":1,"bbox":[1120,34,96,24]}
+{"kind":"textbox","slide":8,"id":"9","role":"title","text":"关键技术实现","textPreview":"关键技术实现","textChars":6,"textLines":1,"bbox":[64,78,760,64]}
+{"kind":"textbox","slide":8,"id":"10","role":"subtitle","text":"前端体验、服务治理、数据持久化和 AI 接入各自有明确分工。","textPreview":"前端体验、服务治理、数据持久化和 AI 接入各自有明确分工。","textChars":30,"textLines":1,"bbox":[66,136,860,46]}
+{"kind":"shape","slide":8,"id":"11","role":"header rule","shapeType":"rect","bbox":[64,190,1152,1]}
+{"kind":"shape","slide":8,"id":"12","role":"stack card 前端技术 panel","shapeType":"roundRect","bbox":[64,224,522,230]}
+{"kind":"shape","slide":8,"id":"13","role":"stack card 前端技术 accent","shapeType":"rect","bbox":[64,224,522,7]}
+{"kind":"textbox","slide":8,"id":"14","role":"stack card 前端技术 title","text":"前端技术","textPreview":"前端技术","textChars":4,"textLines":1,"bbox":[82,242,486,28]}
+{"kind":"textbox","slide":8,"id":"15","role":"stack card 前端技术 body","text":"Vue 3 + Element Plus：页面搭建与表单交互\nECharts：仪表盘统计和趋势图\nMarked + DOMPurify：Markdown 安全渲染\npdfjs-dist：PDF 文件预览","textPreview":"Vue 3 + Element Plus：页面搭建与表单交互 | ECharts：仪表盘统计和趋势图 | Marked + DOMPurify：Markdown 安全渲染 | pdfjs-dist：PDF 文件预览","textChars":101,"textLines":4,"bbox":[82,280,486,158]}
+{"kind":"shape","slide":8,"id":"16","role":"stack card 后端技术 panel","shapeType":"roundRect","bbox":[634,224,582,230]}
+{"kind":"shape","slide":8,"id":"17","role":"stack card 后端技术 accent","shapeType":"rect","bbox":[634,224,582,7]}
+{"kind":"textbox","slide":8,"id":"18","role":"stack card 后端技术 title","text":"后端技术","textPreview":"后端技术","textChars":4,"textLines":1,"bbox":[652,242,546,28]}
+{"kind":"textbox","slide":8,"id":"19","role":"stack card 后端技术 body","text":"Spring Boot + Spring Security：服务与安全控制\nJWT：登录态与接口授权\nMyBatis：数据访问与业务映射\nWebSocket：协作消息与在线交互\nLangChain4j + SSE：AI 接入与流式输出\nMySQL / H2：生产与测试双环境","textPreview":"Spring Boot + Spring Security：服务与安全控制 | JWT：登录态与接口授权 | MyBatis：数据访问与业务映射 | WebSocket：协作消息与在线交互 | LangChain4j + SSE：AI 接入与流式输出 | MySQL / H2：生产与测试双环境","textChars":137,"textLines":6,"bbox":[652,280,546,158]}
+{"kind":"shape","slide":8,"id":"20","role":"callout: 技术与业务的对应关系","shapeType":"roundRect","bbox":[64,482,1152,128]}
+{"kind":"shape","slide":8,"id":"21","role":"callout accent: 技术与业务的对应关系","shapeType":"rect","bbox":[64,482,7,128]}
+{"kind":"textbox","slide":8,"id":"22","role":"callout title: 技术与业务的对应关系","text":"技术与业务的对应关系","textPreview":"技术与业务的对应关系","textChars":10,"textLines":1,"bbox":[82,496,1124,24]}
+{"kind":"textbox","slide":8,"id":"23","role":"callout body: 技术与业务的对应关系","text":"Vue 3 / Element Plus：承担页面与交互。\nMarked / DOMPurify / pdfjs-dist：承担阅读体验和安全渲染。\nJWT / Spring Security / MyBatis / WebSocket / SSE / LangChain4j：承担认证、协作和 AI 流式输出。\nMySQL / H2：承担生产与测试双环境。","textPreview":"Vue 3 / Element Plus：承担页面与交互。 | Marked / DOMPurify / pdfjs-dist：承担阅读体验和安全渲染。 | JWT / Spring Security / MyBatis / WebSocket / SSE / LangChain4j：承担认证、协作和 AI 流式输出。 | MySQL / H2：承担生产与测","textChars":179,"textLines":4,"bbox":[82,526,1124,72]}
+{"kind":"shape","slide":8,"id":"24","role":"tag 1","shapeType":"roundRect","bbox":[64,630,107,28]}
+{"kind":"textbox","slide":8,"id":"25","role":"tag text 1","text":"20MB 上传","textPreview":"20MB 上传","textChars":7,"textLines":1,"bbox":[76,636,83,16]}
+{"kind":"shape","slide":8,"id":"26","role":"tag 2","shapeType":"roundRect","bbox":[183,630,85,28]}
+{"kind":"textbox","slide":8,"id":"27","role":"tag text 2","text":"前后端分离","textPreview":"前后端分离","textChars":5,"textLines":1,"bbox":[195,636,61,16]}
+{"kind":"shape","slide":8,"id":"28","role":"tag 3","shapeType":"roundRect","bbox":[280,630,173,28]}
+{"kind":"textbox","slide":8,"id":"29","role":"tag text 3","text":"Markdown 安全清洗","textPreview":"Markdown 安全清洗","textChars":13,"textLines":1,"bbox":[292,636,149,16]}
+{"kind":"shape","slide":8,"id":"30","role":"tag 4","shapeType":"roundRect","bbox":[465,630,96,28]}
+{"kind":"textbox","slide":8,"id":"31","role":"tag text 4","text":"PDF 预览","textPreview":"PDF 预览","textChars":6,"textLines":1,"bbox":[477,636,72,16]}
+{"kind":"shape","slide":8,"id":"32","role":"tag 5","shapeType":"roundRect","bbox":[573,630,82,28]}
+{"kind":"textbox","slide":8,"id":"33","role":"tag text 5","text":"流式响应","textPreview":"流式响应","textChars":4,"textLines":1,"bbox":[585,636,58,16]}
+{"kind":"shape","slide":9,"id":"2","role":"top stripe","shapeType":"rect","bbox":[0,0,1280,12]}
+{"kind":"shape","slide":9,"id":"3","role":"decor blob","shapeType":"ellipse","bbox":[-110,-60,280,280]}
+{"kind":"shape","slide":9,"id":"4","role":"decor blob","shapeType":"ellipse","bbox":[1040,-120,340,340]}
+{"kind":"shape","slide":9,"id":"5","role":"decor blob","shapeType":"ellipse","bbox":[1020,530,320,320]}
+{"kind":"shape","slide":9,"id":"6","role":"section pill","shapeType":"roundRect","bbox":[64,30,128,34]}
+{"kind":"textbox","slide":9,"id":"7","role":"section label","text":"界面","textPreview":"界面","textChars":2,"textLines":1,"bbox":[78,35,100,22]}
+{"kind":"textbox","slide":9,"id":"8","role":"slide number","text":"09 / 10","textPreview":"09 / 10","textChars":7,"textLines":1,"bbox":[1120,34,96,24]}
+{"kind":"textbox","slide":9,"id":"9","role":"title","text":"界面展示与截图清单","textPreview":"界面展示与截图清单","textChars":9,"textLines":1,"bbox":[64,78,760,64]}
+{"kind":"textbox","slide":9,"id":"10","role":"subtitle","text":"此页预留真实项目截图，请按下面位置补图。","textPreview":"此页预留真实项目截图，请按下面位置补图。","textChars":20,"textLines":1,"bbox":[66,136,860,46]}
+{"kind":"shape","slide":9,"id":"11","role":"header rule","shapeType":"rect","bbox":[64,190,1152,1]}
+{"kind":"shape","slide":9,"id":"12","role":"placeholder: 登录 / 注册页","shapeType":"roundRect","bbox":[64,226,336,118]}
+{"kind":"shape","slide":9,"id":"13","role":"placeholder accent: 登录 / 注册页","shapeType":"rect","bbox":[64,226,336,7]}
+{"kind":"shape","slide":9,"id":"14","role":"placeholder label: 登录 / 注册页","shapeType":"roundRect","bbox":[80,244,150,28]}
+{"kind":"textbox","slide":9,"id":"15","role":"placeholder title: 登录 / 注册页","text":"登录 / 注册页","textPreview":"登录 / 注册页","textChars":8,"textLines":1,"bbox":[92,249,126,16]}
+{"kind":"textbox","slide":9,"id":"16","role":"placeholder body: 登录 / 注册页","text":"左右分栏\n品牌与账号入口","textPreview":"左右分栏 | 品牌与账号入口","textChars":12,"textLines":2,"bbox":[82,290,300,32]}
+{"kind":"shape","slide":9,"id":"17","role":"placeholder: 工作台首页","shapeType":"roundRect","bbox":[418,226,336,118]}
+{"kind":"shape","slide":9,"id":"18","role":"placeholder accent: 工作台首页","shapeType":"rect","bbox":[418,226,336,7]}
+{"kind":"shape","slide":9,"id":"19","role":"placeholder label: 工作台首页","shapeType":"roundRect","bbox":[434,244,150,28]}
+{"kind":"textbox","slide":9,"id":"20","role":"placeholder title: 工作台首页","text":"工作台首页","textPreview":"工作台首页","textChars":5,"textLines":1,"bbox":[446,249,126,16]}
+{"kind":"textbox","slide":9,"id":"21","role":"placeholder body: 工作台首页","text":"统计卡片\n趋势图谱","textPreview":"统计卡片 | 趋势图谱","textChars":9,"textLines":2,"bbox":[436,290,300,32]}
+{"kind":"shape","slide":9,"id":"22","role":"placeholder: 项目 / 文献库页","shapeType":"roundRect","bbox":[64,358,336,118]}
+{"kind":"shape","slide":9,"id":"23","role":"placeholder accent: 项目 / 文献库页","shapeType":"rect","bbox":[64,358,336,7]}
+{"kind":"shape","slide":9,"id":"24","role":"placeholder label: 项目 / 文献库页","shapeType":"roundRect","bbox":[80,376,150,28]}
+{"kind":"textbox","slide":9,"id":"25","role":"placeholder title: 项目 / 文献库页","text":"项目 / 文献库页","textPreview":"项目 / 文献库页","textChars":9,"textLines":1,"bbox":[92,381,126,16]}
+{"kind":"textbox","slide":9,"id":"26","role":"placeholder body: 项目 / 文献库页","text":"项目列表\n上传与搜索","textPreview":"项目列表 | 上传与搜索","textChars":10,"textLines":2,"bbox":[82,422,300,32]}
+{"kind":"shape","slide":9,"id":"27","role":"placeholder: 论文预览页","shapeType":"roundRect","bbox":[418,358,336,118]}
+{"kind":"shape","slide":9,"id":"28","role":"placeholder accent: 论文预览页","shapeType":"rect","bbox":[418,358,336,7]}
+{"kind":"shape","slide":9,"id":"29","role":"placeholder label: 论文预览页","shapeType":"roundRect","bbox":[434,376,150,28]}
+{"kind":"textbox","slide":9,"id":"30","role":"placeholder title: 论文预览页","text":"论文预览页","textPreview":"论文预览页","textChars":5,"textLines":1,"bbox":[446,381,126,16]}
+{"kind":"textbox","slide":9,"id":"31","role":"placeholder body: 论文预览页","text":"Markdown\nPDF 预览","textPreview":"Markdown | PDF 预览","textChars":15,"textLines":2,"bbox":[436,422,300,32]}
+{"kind":"shape","slide":9,"id":"32","role":"placeholder: 评论与协作页","shapeType":"roundRect","bbox":[64,490,336,118]}
+{"kind":"shape","slide":9,"id":"33","role":"placeholder accent: 评论与协作页","shapeType":"rect","bbox":[64,490,336,7]}
+{"kind":"shape","slide":9,"id":"34","role":"placeholder label: 评论与协作页","shapeType":"roundRect","bbox":[80,508,150,28]}
+{"kind":"textbox","slide":9,"id":"35","role":"placeholder title: 评论与协作页","text":"评论与协作页","textPreview":"评论与协作页","textChars":6,"textLines":1,"bbox":[92,513,126,16]}
+{"kind":"textbox","slide":9,"id":"36","role":"placeholder body: 评论与协作页","text":"普通评论\n@AI 留痕","textPreview":"普通评论 | @AI 留痕","textChars":11,"textLines":2,"bbox":[82,554,300,32]}
+{"kind":"shape","slide":9,"id":"37","role":"placeholder: AI 对话 / 工具页","shapeType":"roundRect","bbox":[418,490,336,118]}
+{"kind":"shape","slide":9,"id":"38","role":"placeholder accent: AI 对话 / 工具页","shapeType":"rect","bbox":[418,490,336,7]}
+{"kind":"shape","slide":9,"id":"39","role":"placeholder label: AI 对话 / 工具页","shapeType":"roundRect","bbox":[434,508,150,28]}
+{"kind":"textbox","slide":9,"id":"40","role":"placeholder title: AI 对话 / 工具页","text":"AI 对话 / 工具页","textPreview":"AI 对话 / 工具页","textChars":11,"textLines":1,"bbox":[446,513,126,16]}
+{"kind":"textbox","slide":9,"id":"41","role":"placeholder body: AI 对话 / 工具页","text":"摘要 / 问答\nLaTeX 转写","textPreview":"摘要 / 问答 | LaTeX 转写","textChars":16,"textLines":2,"bbox":[436,554,300,32]}
+{"kind":"shape","slide":9,"id":"42","role":"screenshot guide","shapeType":"roundRect","bbox":[784,226,432,420]}
+{"kind":"shape","slide":9,"id":"43","role":"screenshot guide accent","shapeType":"rect","bbox":[784,226,432,7]}
+{"kind":"textbox","slide":9,"id":"44","role":"screenshot heading","text":"请补充的真实截图","textPreview":"请补充的真实截图","textChars":8,"textLines":1,"bbox":[802,246,210,22]}
+{"kind":"textbox","slide":9,"id":"45","role":"screenshot intro","text":"这一页建议把真正的项目界面补齐。优先使用完整页面截图，少用碎片局部图。","textPreview":"这一页建议把真正的项目界面补齐。优先使用完整页面截图，少用碎片局部图。","textChars":35,"textLines":1,"bbox":[802,278,380,48]}
+{"kind":"textbox","slide":9,"id":"46","role":"screenshot list label","text":"图片清单","textPreview":"图片清单","textChars":4,"textLines":1,"bbox":[802,338,120,20]}
+{"kind":"textbox","slide":9,"id":"47","role":"screenshot checklist","text":"1. 优先使用真实页面截图，不要用示意图替代。\n2. 尽量保留完整界面，少裁碎图。\n3. 如果页面很长，可优先截关键区域。\n4. 建议至少补 4 张核心图：首页、文献库、预览、AI 对话。","textPreview":"1. 优先使用真实页面截图，不要用示意图替代。 | 2. 尽量保留完整界面，少裁碎图。 | 3. 如果页面很长，可优先截关键区域。 | 4. 建议至少补 4 张核心图：首页、文献库、预览、AI 对话。","textChars":94,"textLines":4,"bbox":[802,366,386,200]}
+{"kind":"shape","slide":9,"id":"48","role":"callout: 推荐优先级","shapeType":"roundRect","bbox":[802,572,382,74]}
+{"kind":"shape","slide":9,"id":"49","role":"callout accent: 推荐优先级","shapeType":"rect","bbox":[802,572,7,74]}
+{"kind":"textbox","slide":9,"id":"50","role":"callout title: 推荐优先级","text":"推荐优先级","textPreview":"推荐优先级","textChars":5,"textLines":1,"bbox":[820,586,354,24]}
+{"kind":"textbox","slide":9,"id":"51","role":"callout body: 推荐优先级","text":"首页 > 文献库 > 论文预览 > AI 对话 > 评论页 > 登录页","textPreview":"首页 > 文献库 > 论文预览 > AI 对话 > 评论页 > 登录页","textChars":35,"textLines":1,"bbox":[820,616,354,18]}
+{"kind":"shape","slide":10,"id":"2","role":"top stripe","shapeType":"rect","bbox":[0,0,1280,12]}
+{"kind":"shape","slide":10,"id":"3","role":"decor blob","shapeType":"ellipse","bbox":[-110,-60,280,280]}
+{"kind":"shape","slide":10,"id":"4","role":"decor blob","shapeType":"ellipse","bbox":[1040,-120,340,340]}
+{"kind":"shape","slide":10,"id":"5","role":"decor blob","shapeType":"ellipse","bbox":[1020,530,320,320]}
+{"kind":"shape","slide":10,"id":"6","role":"section pill","shapeType":"roundRect","bbox":[64,30,128,34]}
+{"kind":"textbox","slide":10,"id":"7","role":"section label","text":"总结","textPreview":"总结","textChars":2,"textLines":1,"bbox":[78,35,100,22]}
+{"kind":"textbox","slide":10,"id":"8","role":"slide number","text":"10 / 10","textPreview":"10 / 10","textChars":7,"textLines":1,"bbox":[1120,34,96,24]}
+{"kind":"textbox","slide":10,"id":"9","role":"title","text":"测试结果、亮点与展望","textPreview":"测试结果、亮点与展望","textChars":10,"textLines":1,"bbox":[64,78,760,64]}
+{"kind":"textbox","slide":10,"id":"10","role":"subtitle","text":"用测试和可落地的技术细节证明系统完成度。","textPreview":"用测试和可落地的技术细节证明系统完成度。","textChars":20,"textLines":1,"bbox":[66,136,860,46]}
+{"kind":"shape","slide":10,"id":"11","role":"header rule","shapeType":"rect","bbox":[64,190,1152,1]}
+{"kind":"shape","slide":10,"id":"12","role":"testing coverage panel","shapeType":"roundRect","bbox":[64,224,344,170]}
+{"kind":"shape","slide":10,"id":"13","role":"testing coverage accent","shapeType":"rect","bbox":[64,224,344,7]}
+{"kind":"shape","slide":10,"id":"14","role":"testing coverage badge","shapeType":"ellipse","bbox":[82,240,30,30]}
+{"kind":"textbox","slide":10,"id":"15","role":"testing coverage badge text","text":"T1","textPreview":"T1","textChars":2,"textLines":1,"bbox":[82,241,30,28]}
+{"kind":"textbox","slide":10,"id":"16","role":"testing coverage title","text":"测试覆盖","textPreview":"测试覆盖","textChars":4,"textLines":1,"bbox":[124,242,266,28]}
+{"kind":"textbox","slide":10,"id":"17","role":"testing coverage body","text":"注册登录、项目、论文、评论、AI 功能和仪表盘流程已覆盖。\n前端工具测试涵盖聊天流、引用定位、评论内容、图表、预览等。\n系统支持 JWT 安全控制、MySQL / H2 切换、20MB 上传和前后端分离部署。","textPreview":"注册登录、项目、论文、评论、AI 功能和仪表盘流程已覆盖。 | 前端工具测试涵盖聊天流、引用定位、评论内容、图表、预览等。 | 系统支持 JWT 安全控制、MySQL / H2 切换、20MB 上传和前后端分离部署。","textChars":104,"textLines":3,"bbox":[82,280,308,98]}
+{"kind":"shape","slide":10,"id":"18","role":"testing metrics panel","shapeType":"roundRect","bbox":[426,224,344,170]}
+{"kind":"shape","slide":10,"id":"19","role":"testing metrics accent","shapeType":"rect","bbox":[426,224,344,7]}
+{"kind":"shape","slide":10,"id":"20","role":"testing metrics badge","shapeType":"ellipse","bbox":[444,240,30,30]}
+{"kind":"textbox","slide":10,"id":"21","role":"testing metrics badge text","text":"T2","textPreview":"T2","textChars":2,"textLines":1,"bbox":[444,241,30,28]}
+{"kind":"textbox","slide":10,"id":"22","role":"testing metrics title","text":"技术指标","textPreview":"技术指标","textChars":4,"textLines":1,"bbox":[486,242,266,28]}
+{"kind":"textbox","slide":10,"id":"23","role":"testing metrics body","text":"前后端分离部署\nMySQL / H2 双环境切换\n20MB 文件上传\nSSE 流式响应展示\nWebSocket 协作消息","textPreview":"前后端分离部署 | MySQL / H2 双环境切换 | 20MB 文件上传 | SSE 流式响应展示 | WebSocket 协作消息","textChars":60,"textLines":5,"bbox":[444,280,308,98]}
+{"kind":"shape","slide":10,"id":"24","role":"testing highlight panel","shapeType":"roundRect","bbox":[788,224,428,170]}
+{"kind":"shape","slide":10,"id":"25","role":"testing highlight accent","shapeType":"rect","bbox":[788,224,428,7]}
+{"kind":"shape","slide":10,"id":"26","role":"testing highlight badge","shapeType":"ellipse","bbox":[806,240,30,30]}
+{"kind":"textbox","slide":10,"id":"27","role":"testing highlight badge text","text":"T3","textPreview":"T3","textChars":2,"textLines":1,"bbox":[806,241,30,28]}
+{"kind":"textbox","slide":10,"id":"28","role":"testing highlight title","text":"项目亮点","textPreview":"项目亮点","textChars":4,"textLines":1,"bbox":[848,242,350,28]}
+{"kind":"textbox","slide":10,"id":"29","role":"testing highlight body","text":"AI 被真正嵌入科研协作闭环，而不是只做聊天框。\n流式输出让 AI 更像实时助手。\n文献、评论、检索和对话联动，减少切换成本。\n安全渲染、鉴权和测试保障了系统可用性。\n结果具备留痕和验证机制，适合科研场景。","textPreview":"AI 被真正嵌入科研协作闭环，而不是只做聊天框。 | 流式输出让 AI 更像实时助手。 | 文献、评论、检索和对话联动，减少切换成本。 | 安全渲染、鉴权和测试保障了系统可用性。 | 结果具备留痕和验证机制，适合科研场景。","textChars":103,"textLines":5,"bbox":[806,280,392,98]}
+{"kind":"shape","slide":10,"id":"30","role":"future roadmap panel","shapeType":"roundRect","bbox":[64,418,784,150]}
+{"kind":"shape","slide":10,"id":"31","role":"future roadmap accent","shapeType":"rect","bbox":[64,418,784,7]}
+{"kind":"shape","slide":10,"id":"32","role":"future roadmap badge","shapeType":"ellipse","bbox":[82,434,30,30]}
+{"kind":"textbox","slide":10,"id":"33","role":"future roadmap badge text","text":"F1","textPreview":"F1","textChars":2,"textLines":1,"bbox":[82,435,30,28]}
+{"kind":"textbox","slide":10,"id":"34","role":"future roadmap title","text":"未来规划","textPreview":"未来规划","textChars":4,"textLines":1,"bbox":[124,436,706,28]}
+{"kind":"textbox","slide":10,"id":"35","role":"future roadmap body","text":"引用追踪\n语义检索\n协同标注\n知识图谱\n移动端适配","textPreview":"引用追踪 | 语义检索 | 协同标注 | 知识图谱 | 移动端适配","textChars":25,"textLines":5,"bbox":[82,474,748,78]}
+{"kind":"shape","slide":10,"id":"36","role":"callout: 收尾结论","shapeType":"roundRect","bbox":[868,418,348,150]}
+{"kind":"shape","slide":10,"id":"37","role":"callout accent: 收尾结论","shapeType":"rect","bbox":[868,418,7,150]}
+{"kind":"textbox","slide":10,"id":"38","role":"callout title: 收尾结论","text":"收尾结论","textPreview":"收尾结论","textChars":4,"textLines":1,"bbox":[886,432,320,24]}
+{"kind":"textbox","slide":10,"id":"39","role":"callout body: 收尾结论","text":"ResearchOS 的核心价值，是把 AI 从单点能力变成科研流程中的可验证助手。","textPreview":"ResearchOS 的核心价值，是把 AI 从单点能力变成科研流程中的可验证助手。","textChars":42,"textLines":1,"bbox":[886,462,320,94]}
+{"kind":"shape","slide":10,"id":"40","role":"bottom claim panel","shapeType":"roundRect","bbox":[64,654,1152,42]}
+{"kind":"textbox","slide":10,"id":"41","role":"bottom claim","text":"ResearchOS 的核心价值，是把 AI 从单点能力变成科研流程中的可验证助手。","textPreview":"ResearchOS 的核心价值，是把 AI 从单点能力变成科研流程中的可验证助手。","textChars":42,"textLines":1,"bbox":[84,664,1112,20]}
